@@ -1,6 +1,12 @@
+# Actualizaciones de versión: una vez al mes y agrupadas. Las de seguridad no esperan al
+# calendario, pero necesitan «Dependabot security updates» activado en los ajustes.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    groups:
+      actions:
+        applies-to: version-updates
+        patterns: ["*"]

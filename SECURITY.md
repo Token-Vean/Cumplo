@@ -8,7 +8,7 @@ Security fixes are prioritised for the latest public beta release.
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately through the repository issue tracker or by contacting the maintainer. Do not include sensitive personal data in public reports.
+Please report suspected vulnerabilities through a [private GitHub report](https://github.com/Token-Vean/Cumplo/security/advisories/new), visible only to you and the maintainer. Do not open a public issue. Do not include sensitive personal data.
 
 Useful information in a report:
 
